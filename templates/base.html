@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="../static/stile.css">
+        <meta charset="utf-8">
+        <title>TrentinoInterattivo</title>
+    </head>
+    <body>
+        <div>
+            <h1 class="titolo">{{ titolo }}</h1>
+            <img src="../static/Brenta.jpg" alt="Gruppo del Brenta">
+        </div>
+        <div class="separatore">
+            {% for x in listaMonti %}
+            <p>{{x}}</p>
+            {% endfor %}
+        </div>
+        {% for x in listaMonti%}
+        <div class="monte">
+            <img class="immagineMonte" src="../static/cimaBrenta.jpg">
+            <div class="testoMonte">
+                <h2>{{x}}</h2>
+                <p>Descrizione...</p>
+                <fieldset>
+                    <legend>Diario</legend>
+                    <input type="date" id="data" name="nome">
+                    <input type="text" id="diario" name="nome" placeholder="...">
+                </fieldset>
+            </div>
+        </div>
+        {% endfor %}
+
+    </body>
+</html>
