@@ -1,34 +1,31 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <link rel="stylesheet" href="../static/stile.css">
+        <link rel="stylesheet" href="{{ url_for('static', filename='stile.css') }}">
         <meta charset="utf-8">
         <title>TrentinoInterattivo</title>
     </head>
     <body>
-        <div>
+        <div class="banner">
             <h1 class="titolo">{{ titolo }}</h1>
-            <img src="../static/Brenta.jpg" alt="Gruppo del Brenta">
+            <img src="{{ url_for('static', filename=gruppoBrenta) }}" alt="Gruppo del Brenta">
         </div>
         <div class="separatore">
-            {% for x in listaMonti %}
-            <p>{{x}}</p>
-            {% endfor %}
+            <p>{{ " - ".join(listaMonti) }}</p>
         </div>
-        {% for x in listaMonti%}
+        {% for x in listaMonti %}
         <div class="monte">
-            <img class="immagineMonte" src="../static/cimaBrenta.jpg">
+            <img class="immagineMonte" src="{{ url_for('static', filename=cimaBrenta) }}" alt="{{ x }}">
             <div class="testoMonte">
-                <h2>{{x}}</h2>
+                <h2>{{ x }}</h2>
                 <p>Descrizione...</p>
-                <fieldset>
+                <fieldset class="diario">
                     <legend>Diario</legend>
-                    <input type="date" id="data" name="nome">
-                    <input type="text" id="diario" name="nome" placeholder="...">
+                    <input type="date" id="data{x}" name="data">
+                    <input type="text" id="diario{x}" name="diario" placeholder="...">
                 </fieldset>
             </div>
         </div>
         {% endfor %}
-
     </body>
 </html>

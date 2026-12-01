@@ -1,46 +1,122 @@
+@font-face {
+  font-family: GothamBlack;
+  src: url("gothamBlack.ttf");
+}
+
+@font-face {
+  font-family: GothamMedium;
+  src: url("gothamMedium.otf");
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: Georgia, serif;
+  margin: 0;
+  font-family: GothamMedium, sans-serif;
   background-color: #026996;
-  margin: 0%;
 }
 
-div {
-  margin: 0%;
+.banner {
+  position: relative;
 }
 
-.monte {
-  display: flex;
-  align-items: center; 
-  gap: 20px;     
-  margin: 40px;      
-}
-
-.testoMonte {
-  width: 150px;        
-  height: auto;        
+.banner img {
+  display: block;
+  width: 100%;
 }
 
 .titolo {
   position: absolute;
+  top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+  margin: 0;
+  padding: 6px 14px;
+  background-color: #ffffff;
+  font-family: GothamBlack, sans-serif;
+  font-size: 300%;
 }
 
 .separatore {
-  background-color: #C1D72F;
-  height: 20px;
-  margin: 0%;
+  margin: 0;
+  min-height: 28px;
+  padding: 4px 12px;
+  background-color: #c1d72f;
   text-align: center;
   font-size: large;
 }
 
-.titoloCielo {
-  background-color: #709BDF;
-  margin: 0%;
-  color: black;
-  border-bottom: 3px solid black;
+.monte {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  margin: 32px 40px;
+  padding: 16px;
+  background-color: #d0dee0;
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .immagineMonte {
-  width: 200px;
+  display: block;
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+.testoMonte {
+  flex: 1;
+  min-width: 0;
+}
+
+.testoMonte h2 {
+  margin-top: 0;
+}
+
+.testoMonte fieldset,
+.diario {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.diario input[type="date"] {
+  align-self: flex-start;
+  width: auto;
+}
+
+.diario input[type="text"] {
+  width: 100%;
+}
+
+.griglia-regioni {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.scheda-regione {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+  color: #111111;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.scheda-regione img {
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+}
+
+.scheda-regione:hover {
+  background-color: #c1d72f;
 }

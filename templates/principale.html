@@ -1,19 +1,41 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <link rel="stylesheet" href="stile.css">
+        <link rel="stylesheet" href="{{ url_for('static', filename='stile.css') }}">
         <meta charset="utf-8">
         <title>TrentinoInterattivo</title>
     </head>
     <body>
         <h1>TrentinoInterattivo</h1>
-        <a href="{{ url_for('brenta') }}">brenta</a>
-        <a href="{{ url_for('adamello') }}">adamello</a>
-        <a href="{{ url_for('bondone') }}">bondone</a>
-        <a href="{{ url_for('lagorai') }}">lagorai</a>
-        <a href="{{ url_for('marmolada') }}">marmolada</a>
-        <a href="{{ url_for('ortles') }}">ortles</a>
-        <a href="{{ url_for('vigolana') }}">vigolana</a>
-        <img src="GruppiMontuosi.jpg" alt="GruppiMontuosi">
+        <div class="griglia-regioni">
+            <a class="scheda-regione" href="{{ url_for('brenta') }}">
+                <img src="{{ url_for('static', filename='brenta.svg') }}" alt="brenta">
+                <span>brenta</span>
+            </a>
+            <a class="scheda-regione" href="{{ url_for('adamello') }}">
+                <img src="{{ url_for('static', filename='adamello.svg') }}" alt="adamello">
+                <span>adamello</span>
+            </a>
+            <a class="scheda-regione" href="{{ url_for('bondone') }}">
+                <img src="{{ url_for('static', filename='bondone.svg') }}" alt="bondone">
+                <span>bondone</span>
+            </a>
+            <a class="scheda-regione" href="{{ url_for('lagorai') }}">
+                <img src="{{ url_for('static', filename='lagorai.svg') }}" alt="lagorai">
+                <span>lagorai</span>
+            </a>
+            <a class="scheda-regione" href="{{ url_for('marmolada') }}">
+                <img src="{{ url_for('static', filename='marmolada.svg') }}" alt="marmolada">
+                <span>marmolada</span>
+            </a>
+            <a class="scheda-regione" href="{{ url_for('ortles') }}">
+                <img src="{{ url_for('static', filename='ortles.svg') }}" alt="ortles">
+                <span>ortles</span>
+            </a>
+            <a class="scheda-regione" href="{{ url_for('vigolana') }}">
+                <img src="{{ url_for('static', filename='vigolana.svg') }}" alt="vigolana">
+                <span>vigolana</span>
+            </a>
+        </div>
     </body>
 </html>

@@ -10,10 +10,13 @@ def home():
 
 @app.route("/base")
 def base():
-    titolo = "brenta"
-
-    listaMonti = ["ambiez", "tosa"]
-    return render_template("base.html", titolo=titolo, listaMonti=listaMonti)
+    return render_template(
+        "base.html",
+        titolo = "DOLOMITI DI BRENTA",
+        listaMonti = ["Brenta", "Tosa", "Ambiez", "Campanile Alto", " Grosté", "Campanile Basso", "Ghez"],
+        gruppoBrenta = "gruppoBrenta.jpg",
+        cimaBrenta = "cimaBrenta.jpg"
+        )
 
 @app.route("/adamello")
 def adamello():
@@ -25,7 +28,13 @@ def bondone():
 
 @app.route("/brenta")
 def brenta():
-    return render_template("brenta.html")
+    return render_template(
+        "base.html",
+        titolo = "DOLOMITI DI BRENTA",
+        listaMonti = ["Brenta", "Tosa", "Ambiez", "Campanile Alto", " Grosté", "Campanile Basso", "Ghez"],
+        gruppoBrenta = "gruppoBrenta.jpg",
+        cimaBrenta = "cimaBrenta.jpg"
+        )
 
 @app.route("/lagorai")
 def lagorai():
