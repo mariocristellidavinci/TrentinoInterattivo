@@ -8,21 +8,24 @@
     <body>
         <div class="banner">
             <h1 class="titolo">{{ titolo }}</h1>
-            <img src="{{ url_for('static', filename=gruppoBrenta) }}" alt="Gruppo del Brenta">
+            <img src="{{ url_for('static', filename=banner) }}" alt="Gruppo del Brenta">
         </div>
         <div class="separatore">
             <p>{{ " - ".join(listaMonti) }}</p>
+            {% for monte in listaMonti%}
+            <a href="{{ url_for('brenta') }}">{{monte}}    </a>
+            {% endfor %}
         </div>
-        {% for x in listaMonti %}
+        {% for monte in listaMonti %}
         <div class="monte">
-            <img class="immagineMonte" src="{{ url_for('static', filename=cimaBrenta) }}" alt="{{ x }}">
+            <img class="immagineMonte" src="{{ url_for('static', filename=cimaBrenta)}}" alt="{{ x }}">
             <div class="testoMonte">
-                <h2>{{ x }}</h2>
+                <h2>{{ monte }}</h2>
                 <p>Descrizione...</p>
                 <fieldset class="diario">
                     <legend>Diario</legend>
-                    <input type="date" id="data{x}" name="data">
-                    <input type="text" id="diario{x}" name="diario" placeholder="...">
+                    <input type="date" id="data{{monte}}" name="data">
+                    <input type="text" id="diario{{monte}}" name="diario" placeholder="...">
                 </fieldset>
             </div>
         </div>

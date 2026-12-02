@@ -2,21 +2,9 @@ from flask import Flask, render_template
 
 app = Flask(__name__)
 
-
-
 @app.route("/")
 def home():
     return render_template("principale.html")
-
-@app.route("/base")
-def base():
-    return render_template(
-        "base.html",
-        titolo = "DOLOMITI DI BRENTA",
-        listaMonti = ["Brenta", "Tosa", "Ambiez", "Campanile Alto", " Grosté", "Campanile Basso", "Ghez"],
-        gruppoBrenta = "gruppoBrenta.jpg",
-        cimaBrenta = "cimaBrenta.jpg"
-        )
 
 @app.route("/adamello")
 def adamello():
@@ -29,10 +17,19 @@ def bondone():
 @app.route("/brenta")
 def brenta():
     return render_template(
-        "base.html",
+        "baseGruppo.html",
         titolo = "DOLOMITI DI BRENTA",
         listaMonti = ["Brenta", "Tosa", "Ambiez", "Campanile Alto", " Grosté", "Campanile Basso", "Ghez"],
-        gruppoBrenta = "gruppoBrenta.jpg",
+        banner = "gruppoBrenta.jpg",
+        cimaBrenta = "cimaBrenta.jpg"
+        )
+
+@app.route("/brenta/tosa")
+def tosa():
+    return render_template(
+        "baseGruppo.html",
+        titolo = "TOSA",
+        banner = "gruppoBrenta.jpg",
         cimaBrenta = "cimaBrenta.jpg"
         )
 

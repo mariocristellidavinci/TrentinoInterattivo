@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="{{ url_for('static', filename='stile.css') }}">
+        <meta charset="utf-8">
+        <title>TrentinoInterattivo</title>
+    </head>
+    <body>
+        <div class="banner">
+            <h1 class="titolo">{{ titolo }}</h1>
+            <img src="{{ url_for('static', filename=banner) }}" alt="Gruppo del Brenta">
+        </div>
+    </body>
+</html>
