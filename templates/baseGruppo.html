@@ -11,9 +11,8 @@
             <img src="{{ url_for('static', filename=banner) }}" alt="Gruppo del Brenta">
         </div>
         <div class="separatore">
-            <p>{{ " - ".join(listaMonti) }}</p>
             {% for monte in listaMonti%}
-            <a href="{{ url_for('brenta') }}">{{monte}}    </a>
+            <a href="{{ url_for(monte.lower()) }}">{{monte}}  -  </a>
             {% endfor %}
         </div>
         {% for monte in listaMonti %}

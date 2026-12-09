@@ -19,7 +19,7 @@ def brenta():
     return render_template(
         "baseGruppo.html",
         titolo = "DOLOMITI DI BRENTA",
-        listaMonti = ["Brenta", "Tosa", "Ambiez", "Campanile Alto", " Grosté", "Campanile Basso", "Ghez"],
+        listaMonti = ["Brenta", "Tosa", "Ambiez", "Ghez"],
         banner = "gruppoBrenta.jpg",
         cimaBrenta = "cimaBrenta.jpg"
         )
@@ -32,6 +32,23 @@ def tosa():
         banner = "gruppoBrenta.jpg",
         cimaBrenta = "cimaBrenta.jpg"
         )
+@app.route("/brenta/ambiez")
+def ambiez():
+    return render_template(
+        "baseGruppo.html",
+        titolo = "AMBIEZ",
+        banner = "gruppoBrenta.jpg",
+        cimaBrenta = "cimaBrenta.jpg"
+        )
+@app.route("/brenta/ghez")
+def ghez():
+    return render_template(
+        "baseGruppo.html",
+        titolo = "GHEZ",
+        banner = "gruppoBrenta.jpg",
+        cimaBrenta = "cimaBrenta.jpg"
+        )
+
 
 @app.route("/lagorai")
 def lagorai():
