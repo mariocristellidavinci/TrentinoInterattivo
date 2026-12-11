@@ -6,6 +6,10 @@ app = Flask(__name__)
 def home():
     return render_template("principale.html")
 
+@app.route("/test")
+def test():
+    return render_template("mappaTest.html")
+
 @app.route("/adamello")
 def adamello():
     return render_template("adamello.html")
