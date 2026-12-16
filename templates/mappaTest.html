@@ -6,24 +6,17 @@
         <title>TrentinoInterattivo</title>
     </head>
     <body>
-        <a class="scheda-regione" href="{{ url_for('brenta') }}">
-            <img src="{{ url_for('static', filename='brenta.svg') }}" alt="brenta">
-        </a>
-        <a class="scheda-regione" href="{{ url_for('adamello') }}">
-            <img src="{{ url_for('static', filename='adamello.svg') }}" alt="adamello">
-        </a>
-        <a class="scheda-regione" href="{{ url_for('bondone') }}">
-            
-        </a>
-        <a class="scheda-regione" href="{{ url_for('lagorai') }}">
-            
-        </a>
-        <a class="scheda-regione" href="{{ url_for('marmolada') }}">
-            
-        </a>
-        <a class="scheda-regione" href="{{ url_for('ortles') }}">
-            
-        </a>
-        <a class="scheda-regione" href="{{ url_for('vigolana') }}">  
+        <img src="{{ url_for('static', filename="GruppiMontuosi.jpg") }}" usemap="#image-map">
+
+        <map name="image-map">
+            <area href="{{ url_for('adamello') }}" alt="adamello" title="adamello" href="" coords="402,1917,747,1395,1023,712,518,870,292,1474" shape="poly">
+            <area href="{{ url_for('lagorai') }}" alt="lagorai" title="lagorai" href="" coords="1799,1412,2525,1392,2649,745,1907,850,1509,1132" shape="poly">
+            <area href="{{ url_for('brenta') }}" alt="brenta" title="brenta" href="" coords="924,1299,1147,1239,1342,853,1280,505,1094,672,899,1121" shape="poly">
+            <area href="{{ url_for('bondone') }}" alt="bondone" title="bondone" href="" coords="1071,1717,1204,1813,1466,1352,1297,1279" shape="poly">
+            <area href="" alt="paganella" title="paganella" href="" coords="1159,1262,1376,1231,1427,923,1317,977" shape="poly">
+            <area href="{{ url_for('vigolana') }}" alt="vigolana" title="vigolana" href="" coords="1562,2129,1387,1739,1557,1310,1732,1708" shape="poly">
+            <area href="{{ url_for('marmolada') }}" alt="marmolada" title="marmolada" href="" coords="2426,624,2728,590,2886,291,2570,277" shape="poly">
+            <area href="{{ url_for('ortles') }}" alt="ortles" title="ortles" href="" coords="529,796,1026,601,919,212,622,277,428,511" shape="poly">
+        </map>  
     </body>
 </html>

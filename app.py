@@ -56,19 +56,19 @@ def ghez():
 
 @app.route("/lagorai")
 def lagorai():
-    return render_template("lagorai.html")
+    return render_template("baseGruppo.html")
 
 @app.route("/marmolada")
 def marmolada():
-    return render_template("marmolada.html")
+    return render_template("baseGruppo.html")
 
 @app.route("/ortles")
 def ortles():
-    return render_template("ortles.html")
+    return render_template("baseGruppo.html")
 
 @app.route("/vigolana")
 def vigolana():
-    return render_template("vigolana.html")
+    return render_template("baseGruppo.html")
 
 if __name__ == "__main__":
     app.run(debug = True)
