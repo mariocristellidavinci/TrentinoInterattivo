@@ -27,6 +27,16 @@ body {
   width: 100%;
 }
 
+.mappa {
+  object-fit: contain;
+  width: 100%;
+  height: 100%;
+}
+
+.mappaContenitore {
+  height :initial;
+}
+
 .titolo {
   position: absolute;
   top: 50%;
